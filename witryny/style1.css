@@ -1,11 +1,13 @@
 * {
     font-family: Cambria;
     text-align: center;
+    margin: 0;
+    padding: 0;
 }
 #baner {
     background-color: rgb(120,0,46);
     color: white;
-    margin: 5px;
+    padding: 5px;
     font-size: 150%;
 }
 #menu{
@@ -15,6 +17,7 @@
     display: block;
     
 }
+
 #lewy{
     background-color: snow;
     color: olivedrab;
@@ -22,6 +25,11 @@
     height: 322px;
     clear: right;
     float: left;
+}
+table {
+    padding: 0;
+    border: 1px solid black;
+   
 }
 #prawy{
     background-color: rgb(173, 20, 87);
@@ -32,6 +40,6 @@
 #stopka{
     background-color: rgb(120,0,46);
     color: white;
-    margin: 5px;
+    padding: 5px;
     font-size: 150%;
 }
