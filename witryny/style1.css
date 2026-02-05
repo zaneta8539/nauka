@@ -12,10 +12,7 @@
 }
 #menu{
     background-color: rgb(173,20,87);
-    height: 20px;
     text-align: left;
-    display: block;
-    
 }
 
 #lewy{
@@ -28,8 +25,8 @@
 }
 table {
     padding: 0;
-    border: 1px solid black;
-   
+    border: 1px olivedrab;
+    width: 90%;
 }
 #prawy{
     background-color: rgb(173, 20, 87);
